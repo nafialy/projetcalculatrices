@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>CALCULATRICE</title>
+</head>
+<body>
+    <!--pour appeler une classe dans la balise <div> on fait juste un (point.)plus le nom de la classe et ça affiche-->
+    <div class="calculatrice">
+        <input type="text" id="ecran"class="ecran"readonly><!--cette partir permet l'affichage simple,manupilation
+        facile en js et lisible pour les correcteurs-->
+        <br>
+        <div class="touches">
+            <button class="button">AC</button>
+            <button class="button">()</button>
+            <button class="button">%</button>
+            <button class="button">/</button>
+            <button class="button">7</button>
+            <button class="button">8</button>
+            <button class="button">9</button>
+            <button class="button">*</button>
+            <button class="button">4</button>
+            <button class="button">5</button>
+            <button class="button">6</button>
+            <button class="button">-</button>
+            <button class="button">1</button>
+            <button class="button">2</button>
+            <button class="button">3</button>
+            <button class="button">+</button>
+            <button class="button">0</button>
+            <button class="button">.</button>
+            <button class="button backspace" data-action="backspace">⌫</button>
+            <button class="button">=</button>
+        </div>
+        
+    </div>
+    <script src="./app.js"></script>
+</body>
+</html>
